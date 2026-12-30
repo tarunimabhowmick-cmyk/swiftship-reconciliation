@@ -11,3 +11,18 @@
 - Currency: 1 USD = 85 INR, 1 EUR = 1.10 USD (fixed for this exercise)
 - Dates written like 03/12/2026 are read as day/month/year
 - As-of time: 2026-12-30 00:00 UTC
+## Live dashboard
+https://swiftship-reconciliation-tarunima.streamlit.app
+
+## Documents
+- CUSTOMER_HANDOVER.md
+- DIAGNOSIS.md
+- EMAILS.md
+
+## Run locally
+    pip install -r requirements.txt
+    python src/seed.py
+    streamlit run app.py
+
+## Not included
+Customer refund claims are loaded but not counted in the total at risk.
