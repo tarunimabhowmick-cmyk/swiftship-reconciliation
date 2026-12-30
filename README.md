@@ -14,6 +14,8 @@
 ## Live dashboard
 https://swiftship-reconciliation-tarunima.streamlit.app
 
+If the app is asleep, click "Yes, get this app back up!" and wait a minute.
+
 ## Documents
 - CUSTOMER_HANDOVER.md
 - DIAGNOSIS.md
