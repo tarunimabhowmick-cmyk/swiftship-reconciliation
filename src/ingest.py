@@ -47,6 +47,8 @@ def cents(row, field):
     return int((amount * TO_USD[currency] * 100).quantize(Decimal("1"), ROUND_HALF_UP))
 
 def clean_order(r):
+    if need(r, "customer_tier") not in ("Enterprise", "Standard"):
+        raise ValueError(f"unknown customer_tier: {r['customer_tier']}")
     return (need(r, "order_id"), date(r, "order_date"), date(r, "promised_date"),
             cents(r, "order_value"), need(r, "customer_tier"),
             (r.get("carrier_code") or "").strip(), need(r, "order_status"))
@@ -74,7 +76,7 @@ def load_rows(db, table, rows, clean):
                 marks = ",".join("?" * len(record))
                 db.execute(f"INSERT INTO {table} VALUES ({marks})", record)
                 stats["new"] += 1
-            elif old == record:
+            elif tuple(old) == record:
                 stats["duplicate"] += 1
             else:
                 raise ValueError(f"same {key} already loaded with different data")

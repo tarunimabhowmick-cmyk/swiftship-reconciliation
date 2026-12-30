@@ -93,6 +93,9 @@ def report(db_path=ROOT / "swiftship.db"):
     db = sqlite3.connect(db_path)
     total = db.execute("SELECT SUM(amount_cents) FROM exceptions").fetchone()[0]
     print(f"TOTAL AT RISK: ${total / 100:,.2f}")
+    savings = db.execute("""SELECT SUM(amount_cents) FROM exceptions
+        WHERE type IN ('Stalled shipment', 'Billing overcharge')""").fetchone()[0]
+    print(f"POSSIBLE SAVINGS (up to): ${savings / 100:,.2f}")
     for column, title, limit in [("type", "BY TYPE", 10), ("carrier", "BY CARRIER", 10), ("fix", "TOP 3 FIXES", 3)]:
         print(f"\n{title}")
         query = f"""SELECT {column}, COUNT(*), SUM(amount_cents) FROM exceptions
