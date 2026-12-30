@@ -5,6 +5,7 @@ import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).parent / "src"))
 from reconcile import reconcile
+from stretch import actions, tools
 
 DB = Path(__file__).parent / "swiftship.db"
 st.set_page_config(page_title="SwiftShip", layout="wide")
@@ -14,6 +15,7 @@ def build():
     reconcile(DB)
 
 build()
+tools(DB)
 db = sqlite3.connect(DB)
 
 def table(sql, params=()):
@@ -69,6 +71,7 @@ if rows and rows[0] < len(view):
     oid = item.order_id
     st.subheader(f"{item.type}: {oid}")
     st.text(item.reason)
+    actions(DB, item)
 
     erp, tracking, billing = st.columns(3)
     erp.markdown("**ERP order**")
