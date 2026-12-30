@@ -1,0 +1,695 @@
+[
+  {
+    "invoice_id": "INV-0001",
+    "order_id": "ORD-1001",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "160.00",
+    "currency": "USD",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0002",
+    "order_id": "ORD-1002",
+    "carrier_code": "BLD",
+    "type": "carrier_charge",
+    "amount": "10200.00",
+    "currency": "INR",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0003",
+    "order_id": "ORD-1003",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "160.00",
+    "currency": "USD",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0004",
+    "order_id": "ORD-1004",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "210.08",
+    "currency": "USD",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0005",
+    "order_id": "ORD-1005",
+    "carrier_code": "DLV",
+    "type": "carrier_charge",
+    "amount": "7726.50",
+    "currency": "INR",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0006",
+    "order_id": "ORD-1006",
+    "carrier_code": "BLD",
+    "type": "carrier_charge",
+    "amount": "120.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0007",
+    "order_id": "ORD-1007",
+    "carrier_code": "BLD",
+    "type": "carrier_charge",
+    "amount": "110.18",
+    "currency": "EUR",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0008",
+    "order_id": "ORD-1008",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "160.00",
+    "currency": "USD",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0009",
+    "order_id": "ORD-1009",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "165.27",
+    "currency": "EUR",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0010",
+    "order_id": "ORD-1010",
+    "carrier_code": "DLV",
+    "type": "carrier_charge",
+    "amount": "117.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0011",
+    "order_id": "ORD-1011",
+    "carrier_code": "DLV",
+    "type": "carrier_charge",
+    "amount": "106.37",
+    "currency": "EUR",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0012",
+    "order_id": "ORD-1012",
+    "carrier_code": "BLD",
+    "type": "carrier_charge",
+    "amount": "10302.00",
+    "currency": "INR",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0013",
+    "order_id": "ORD-1013",
+    "carrier_code": "DLV",
+    "type": "carrier_charge",
+    "amount": "90.90",
+    "currency": "USD",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0014",
+    "order_id": "ORD-1014",
+    "carrier_code": "DLV",
+    "type": "carrier_charge",
+    "amount": "90.00",
+    "currency": "USD",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0015",
+    "order_id": "ORD-1015",
+    "carrier_code": "BLD",
+    "type": "carrier_charge",
+    "amount": "10302.00",
+    "currency": "INR",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0016",
+    "order_id": "ORD-1016",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "165.27",
+    "currency": "EUR",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0017",
+    "order_id": "ORD-1017",
+    "carrier_code": "BLD",
+    "type": "carrier_charge",
+    "amount": "121.20",
+    "currency": "USD",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0018",
+    "order_id": "ORD-1018",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "161.60",
+    "currency": "USD",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0019",
+    "order_id": "ORD-1019",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "180.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0020",
+    "order_id": "ORD-1020",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "15453.00",
+    "currency": "INR",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0021",
+    "order_id": "ORD-1021",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "146.91",
+    "currency": "EUR",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0022",
+    "order_id": "ORD-1022",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "20088.90",
+    "currency": "INR",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0023",
+    "order_id": "ORD-1023",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "180.00",
+    "currency": "USD",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0024",
+    "order_id": "ORD-1024",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "180.00",
+    "currency": "USD",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0025",
+    "order_id": "ORD-1025",
+    "carrier_code": "BLD",
+    "type": "carrier_charge",
+    "amount": "121.20",
+    "currency": "USD",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0026",
+    "order_id": "ORD-1026",
+    "carrier_code": "DLV",
+    "type": "carrier_charge",
+    "amount": "82.64",
+    "currency": "EUR",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0027",
+    "order_id": "ORD-1027",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "15300.00",
+    "currency": "INR",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0028",
+    "order_id": "ORD-1028",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "180.00",
+    "currency": "USD",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0029",
+    "order_id": "ORD-1029",
+    "carrier_code": "DLV",
+    "type": "carrier_charge",
+    "amount": "9945.00",
+    "currency": "INR",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0030",
+    "order_id": "ORD-1030",
+    "carrier_code": "DLV",
+    "type": "carrier_charge",
+    "amount": "90.00",
+    "currency": "USD",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0031",
+    "order_id": "ORD-1031",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "161.60",
+    "currency": "USD",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0032",
+    "order_id": "ORD-1032",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "19890.00",
+    "currency": "INR",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0033",
+    "order_id": "ORD-1033",
+    "carrier_code": "BLD",
+    "type": "carrier_charge",
+    "amount": "10302.00",
+    "currency": "INR",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0034",
+    "order_id": "ORD-1034",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "145.45",
+    "currency": "EUR",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0035",
+    "order_id": "ORD-1035",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "13600.00",
+    "currency": "INR",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0036",
+    "order_id": "ORD-1036",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "160.00",
+    "currency": "USD",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0037",
+    "order_id": "ORD-1037",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "180.00",
+    "currency": "USD",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0038",
+    "order_id": "ORD-1038",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "180.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0039",
+    "order_id": "ORD-1039",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "13736.00",
+    "currency": "INR",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0040",
+    "order_id": "ORD-1040",
+    "carrier_code": "DLV",
+    "type": "carrier_charge",
+    "amount": "90.00",
+    "currency": "USD",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0041",
+    "order_id": "ORD-1041",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "161.60",
+    "currency": "USD",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0042",
+    "order_id": "ORD-1042",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "180.00",
+    "currency": "USD",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0043",
+    "order_id": "ORD-1043",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "13600.00",
+    "currency": "INR",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0044",
+    "order_id": "ORD-1044",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "17856.80",
+    "currency": "INR",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0045",
+    "order_id": "ORD-1045",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "163.64",
+    "currency": "EUR",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0046",
+    "order_id": "ORD-1046",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "160.00",
+    "currency": "USD",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0047",
+    "order_id": "ORD-1047",
+    "carrier_code": "BLD",
+    "type": "carrier_charge",
+    "amount": "141.82",
+    "currency": "EUR",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0048",
+    "order_id": "ORD-1048",
+    "carrier_code": "BLD",
+    "type": "carrier_charge",
+    "amount": "120.00",
+    "currency": "USD",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0049",
+    "order_id": "ORD-1049",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "161.60",
+    "currency": "USD",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0050",
+    "order_id": "ORD-1050",
+    "carrier_code": "DLV",
+    "type": "carrier_charge",
+    "amount": "7650.00",
+    "currency": "INR",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0051",
+    "order_id": "ORD-1051",
+    "carrier_code": "DLV",
+    "type": "carrier_charge",
+    "amount": "90.00",
+    "currency": "USD",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0052",
+    "order_id": "ORD-1052",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "180.00",
+    "currency": "USD",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0053",
+    "order_id": "ORD-1053",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "19890.00",
+    "currency": "INR",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0054",
+    "order_id": "ORD-1054",
+    "carrier_code": "BLD",
+    "type": "carrier_charge",
+    "amount": "120.00",
+    "currency": "USD",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0055",
+    "order_id": "ORD-1055",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "181.80",
+    "currency": "USD",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0056",
+    "order_id": "ORD-1056",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "145.45",
+    "currency": "EUR",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0057",
+    "order_id": "ORD-1057",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "160.00",
+    "currency": "USD",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0058",
+    "order_id": "ORD-1058",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "19890.00",
+    "currency": "INR",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0059",
+    "order_id": "ORD-1059",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "145.45",
+    "currency": "EUR",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0060",
+    "order_id": "ORD-1060",
+    "carrier_code": "BLD",
+    "type": "carrier_charge",
+    "amount": "10302.00",
+    "currency": "INR",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0061",
+    "order_id": "ORD-1034",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "145.45",
+    "currency": "EUR",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0062",
+    "order_id": "ORD-1055",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "181.80",
+    "currency": "USD",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0063",
+    "order_id": "ORD-1009",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "165.27",
+    "currency": "EUR",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0064",
+    "order_id": "ORD-1018",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "161.60",
+    "currency": "USD",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0065",
+    "order_id": "ORD-1037",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "180.00",
+    "currency": "USD",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0066",
+    "order_id": "ORD-7701",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "180.00",
+    "currency": "USD",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0067",
+    "order_id": "ORD-7702",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "15300.00",
+    "currency": "INR",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0068",
+    "order_id": "ORD-7703",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "163.64",
+    "currency": "EUR",
+    "invoice_date": "28 Dec 2026"
+  },
+  {
+    "invoice_id": "INV-0069",
+    "order_id": "ORD-1001",
+    "carrier_code": "FDX",
+    "type": "refund_claim",
+    "amount": "45.45",
+    "currency": "EUR",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0070",
+    "order_id": "ORD-1009",
+    "carrier_code": "DHL",
+    "type": "refund_claim",
+    "amount": "50.00",
+    "currency": "USD",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0071",
+    "order_id": "ORD-1012",
+    "carrier_code": "BLD",
+    "type": "refund_claim",
+    "amount": "4250.00",
+    "currency": "INR",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-0072",
+    "order_id": "ORD-1013",
+    "carrier_code": "DLV",
+    "type": "refund_claim",
+    "amount": "4250.00",
+    "currency": "INR",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0017",
+    "order_id": "ORD-1017",
+    "carrier_code": "BLD",
+    "type": "carrier_charge",
+    "amount": "121.20",
+    "currency": "USD",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0027",
+    "order_id": "ORD-1027",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "15300.00",
+    "currency": "INR",
+    "invoice_date": "2026-12-28"
+  },
+  {
+    "invoice_id": "INV-0009",
+    "order_id": "ORD-1009",
+    "carrier_code": "DHL",
+    "type": "carrier_charge",
+    "amount": "165.27",
+    "currency": "EUR",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-9001",
+    "order_id": "ORD-1001",
+    "carrier_code": "FDX",
+    "type": "carrier_charge",
+    "amount": "N/A",
+    "currency": "USD",
+    "invoice_date": "28/12/2026"
+  },
+  {
+    "invoice_id": "INV-9002",
+    "order_id": "ORD-1002",
+    "carrier_code": "BLD",
+    "type": "carrier_charge",
+    "amount": "10200.00",
+    "currency": "XYZ",
+    "invoice_date": "2026-12-28"
+  }
+]
