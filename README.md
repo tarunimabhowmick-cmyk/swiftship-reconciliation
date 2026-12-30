@@ -28,3 +28,10 @@ If the app is asleep, click "Yes, get this app back up!" and wait a minute.
 
 ## Not included
 Customer refund claims are loaded but not counted in the total at risk.
+
+## Extra features
+- Approve Dispute, Mark Resolved and Escalate buttons, saved to an audit log
+- Edit and replay for quarantined records
+- "Simulate dirty feed" button that adds messy test records
+
+These are demo changes and may reset when the app restarts. The audit log does not record who clicked.

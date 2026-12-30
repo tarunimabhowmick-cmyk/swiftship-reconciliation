@@ -39,7 +39,7 @@ SwiftShip could save up to $3,416.56 in a month. The savings come from $1,654.65
 
 1. The team member checks the quarantined records every morning and reads the reason for each.
 2. They ask the sender (the courier, or SwiftShip's order system team) for the correct value, and then an IT person loads the file again. Records already loaded won't be duplicated.
-3. The old entry stays in the list, so the team member notes which ones are solved.
+3. When someone fixes a record and clicks replay, the app checks the corrected record. If the record is now readable, it's added to the data and is counted on the dashboard. The record disappears from the quarantine list, and the audit log records that it was replayed.
 
 ## 4. 30-day goals
 1. Late shipment rate: We aim to reduce the late shipment rate from 26.3% to 20%	by contacting couriers before the promised date.
